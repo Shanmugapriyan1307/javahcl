@@ -2,7 +2,7 @@ class gradecalculation {
     public static void main(String[] args) {
         int marks = 85;
 
-        switch (marks / 10) {
+        switch(marks / 10) {
             case 10:
                 System.out.println("A+ Grade");
                 break;
